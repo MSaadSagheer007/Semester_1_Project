@@ -55,3 +55,10 @@
 27. Keep the buttons simply as Load and Save, and make page dragging better with a long mouse press.
 
 28. Make dragging even better and more advanced.
+
+29.Add error reporting for unconnected resistors and shorted sources.
+
+30.Default the simulator exclusively to conventional current flow.
+
+31.Expand the error reporting system to diagnose ammeters connected in parallel and voltmeters connected in series.
+
