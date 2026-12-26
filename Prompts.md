@@ -61,4 +61,4 @@
 30.Default the simulator exclusively to conventional current flow.(WORKED)
 
 31.Expand the error reporting system to diagnose ammeters connected in parallel and voltmeters connected in series.(WORKED)
-
+32. Add the button of light mode/night mode button in simulator.(Worked)
