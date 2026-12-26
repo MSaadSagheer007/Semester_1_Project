@@ -62,3 +62,4 @@
 
 31.Expand the error reporting system to diagnose ammeters connected in parallel and voltmeters connected in series.(WORKED)
 32. Add the button of light mode/night mode button in simulator.(Worked)
+33. Add the button when pressed show the definitions of all the components in the simulator.
